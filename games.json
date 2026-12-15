@@ -1,0 +1,22 @@
+{
+  "dailyBasePerDay": 10,
+  "maxStreakDays": 7,
+  "gemsPerInstalledApp": 30,
+  "activePackages": [
+    "com.OmegaX.AIChatBuddy",
+    "com.OmegaX.ChessMasterAdventure",
+    "com.OmegaX.hyplex",
+    "com.OmegaX.exomaze",
+    "com.OmegaX.swiftcan",
+    "com.OmegaX.dimensionalclash",
+    "com.omegaX.spacerobotscavenger",
+    "com.OmegaX.mergehavenidlemonsters",
+    "com.OmegaX.scribblebounce",
+    "com.OmegaX.ttlrec",
+    "com.OmegaX.neondash",
+    "com.OmegaX.buttercat",
+    "com.OmegaX.orbitling",
+    "com.OmegaX.cratecircuit",
+    "com.OmegaX.frostbell"
+  ]
+}
